@@ -1,0 +1,9 @@
+# providers:
+#  - SQLite3 => 0
+#  - YAML => 1
+#
+# default: YAML
+
+'providerType': 0
+
+
